@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Sébastien — Étudiant L2 ISPM</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#" class="logo">SÉBASTIEN.</a>
+        <ul class="nav-links">
+            <li><a href="#competences">Compétences</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#formation">Formation</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Introduction (Hero) miaraka amin'ny Sary -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="badge-school">🎓 Étudiant en L2 à l'ISPM (Madagascar)</div>
+            <h1>Bonjour, je suis Sébastien.<br>Développeur Web &amp; Python.</h1>
+            <p>Passionné par le développement logiciel et les technologies du web, je conçois des interfaces modernes et des applications performantes en combinant HTML, CSS, JavaScript et Python.</p>
+            <div class="btn-group">
+                <a href="#projets" class="btn">Voir mes projets</a>
+                <a href="#contact" class="btn btn-outline">Me contacter</a>
+            </div>
+        </div>
+
+        <!-- Toeran'ny Sarinao -->
+        <div class="hero-image">
+            <img src="sebastien.jpg" alt="Photo de Sébastien" onerror="this.src='https://ui-avatars.com'">
+        </div>
+    </header>
+
+    <!-- Compétences Techniques -->
+    <section id="competences">
+        <h2 class="section-title">Mes Langages &amp; Compétences</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3>HTML5</h3>
+                <p>Structuration sémantique des pages web, accessibilité et bonnes pratiques SEO.</p>
+            </div>
+            <div class="skill-card">
+                <h3>CSS3</h3>
+                <p>Design moderne, Flexbox, Grid, animations fluides et sites 100% responsive.</p>
+            </div>
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>Dynamisation d'interfaces, manipulation du DOM, logique front-end et appels API.</p>
+            </div>
+            <div class="skill-card">
+                <h3>Python</h3>
+                <p>Algorithmique, automatisation de scripts, traitement de données et développement back-end.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projets -->
+    <section id="projets">
+        <h2 class="section-title">Mes Projets</h2>
+        <div class="projects-grid">
+            
+            <div class="card">
+                <div>
+                    <h3>Application Web Interactive</h3>
+                    <p>Conception d'une interface utilisateur dynamique avec gestion des événements et design adaptatif sur mobile et ordinateur.</p>
+                    <div class="tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                </div>
+                <a href="#">Voir le code / Démo &rarr;</a>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>Outil d'Automatisation &amp; Calcul</h3>
+                    <p>Programme développé en Python permettant de traiter et d'organiser automatiquement des données académiques.</p>
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Algorithmique</span>
+                    </div>
+                </div>
+                <a href="#">Voir le code / Démo &rarr;</a>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>Site Vitrine Moderne</h3>
+                    <p>Création d'un site web complet et rapide, optimisé pour l'expérience utilisateur et hébergé en ligne.</p>
+                    <div class="tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">Responsive</span>
+                    </div>
+                </div>
+                <a href="#">Voir le code / Démo &rarr;</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Formation -->
+    <section id="formation">
+        <h2 class="section-title">Mon Parcours</h2>
+        <div class="education-box">
+            <span>En cours — Niveau Licence 2 (L2)</span>
+            <h3>Institut Supérieur Polytechnique de Madagascar (ISPM)</h3>
+            <p>Formation en informatique, développement logiciel, algorithmique et technologies web.</p>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="contact-box">
+            <h2>À la recherche d'un stage ou d'une collaboration ?</h2>
+            <p>Cliquez sur le bouton ci-dessous pour copier mon adresse email et m'envoyer un message :</p>
+            
+            <div class="email-display" id="mon-email">sebastiensebastien@gmail.com</div>
+            
+            <div>
+                <button onclick="copierEmail()" class="btn" id="btn-copier">📋 Copier mon Email</button>
+            </div>
+            <p id="message-copie" class="copy-success">✅ Adresse email copiée !</p>
+        </div>
+    </section>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>&copy; 2026 Sébastien — Étudiant L2 ISPM. Tous droits réservés.</p>
+    </footer>
+
+    <!-- Script hanaovana copie email -->
+    <script>
+        function copierEmail() {
+            const email = document.getElementById("mon-email").innerText;
+            navigator.clipboard.writeText(email).then(() => {
+                const msg = document.getElementById("message-copie");
+                msg.style.display = "block";
+                setTimeout(() => {
+                    msg.style.display = "none";
+                }, 3000);
+            });
+        }
+    </script>
+
+</body>
+</html>
